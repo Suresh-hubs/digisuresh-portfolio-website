@@ -6,6 +6,158 @@ import type { BlogPost } from '@/types';
  */
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'ai-marketing-tools-2026',
+    title: '7 AI Marketing Tools Worth Your Time in 2026',
+    excerpt:
+      'There are thousands of AI tools and most are noise. Here are the seven I actually use to research, create, advertise and automate — and how they fit together.',
+    category: 'AI Marketing',
+    tags: ['AI', 'Tools', 'Productivity', 'Automation'],
+    author: 'Suresh Bishwakarma',
+    date: '2026-07-15',
+    readingMinutes: 8,
+    cover:
+      'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1600&q=80',
+    content: [
+      {
+        type: 'paragraph',
+        text: 'Every week a new AI tool promises to change your marketing forever. Most will be forgotten in a month. What actually matters is not collecting tools — it is building a small, reliable stack that does real work for your business. Here are the seven I rely on, and exactly what each one is for.',
+      },
+      { type: 'heading', id: 'how-to-choose', text: 'How to choose an AI tool (before you buy anything)' },
+      {
+        type: 'paragraph',
+        text: 'A tool is only worth it if it saves you time or makes you money. Before adding anything to your stack, ask three questions: what specific task does this replace, how much time does it save each week, and will my team actually use it? If you cannot answer clearly, skip it. A focused stack beats a drawer full of subscriptions you never open.',
+      },
+      { type: 'heading', id: 'the-tools', text: 'The seven tools I actually use' },
+      {
+        type: 'list',
+        items: [
+          'A conversational AI (ChatGPT or Claude) — the workhorse for research, writing and brainstorming.',
+          'An AI image tool (Midjourney) — for on-brand visuals and ad creative in minutes.',
+          'An automation platform (Make or n8n) — to connect your apps and run tasks on autopilot.',
+          'An SEO suite (Semrush or Ahrefs) — for keyword research and tracking what actually ranks.',
+          'An email platform with AI (Klaviyo or Mailchimp) — for segmentation and automated journeys.',
+          'An analytics layer (GA4 plus a simple dashboard) — to see what drives real revenue.',
+          'A CRM (HubSpot) — so no lead is ever forgotten and follow-up runs itself.',
+        ],
+      },
+      { type: 'heading', id: 'workflow', text: 'Tools are useless without a workflow' },
+      {
+        type: 'paragraph',
+        text: 'The magic is not in any single tool — it is in how they connect. One strong idea becomes a researched blog post, five social posts, an email and an ad, then flows into your CRM and follow-up sequence automatically. The tools are the instruments; the workflow is the music. Build the workflow first, then plug tools into it.',
+      },
+      {
+        type: 'quote',
+        text: 'The goal is never to use more AI tools. It is to build one system that quietly does the work of a whole team.',
+        cite: 'Suresh Bishwakarma',
+      },
+      { type: 'heading', id: 'start-small', text: 'Start with one, not seven' },
+      {
+        type: 'paragraph',
+        text: 'Do not try to adopt everything at once — that is the fastest way to overwhelm and quit. Pick the single tool that solves your biggest bottleneck this month, master it, then add the next. Momentum beats perfection. If you would like help designing a stack around your specific business, book a free consultation and we will map it out together.',
+      },
+    ],
+  },
+  {
+    slug: 'local-seo-guide-nepal',
+    title: 'The Complete Local SEO Guide for Nepali Businesses',
+    excerpt:
+      'If customers near you cannot find you on Google, you are losing sales every day. Here is a practical, step-by-step local SEO guide built for businesses in Nepal.',
+    category: 'SEO',
+    tags: ['SEO', 'Local SEO', 'Nepal', 'Small Business'],
+    author: 'Suresh Bishwakarma',
+    date: '2026-07-08',
+    readingMinutes: 7,
+    cover:
+      'https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?auto=format&fit=crop&w=1600&q=80',
+    content: [
+      {
+        type: 'paragraph',
+        text: 'When someone in your city searches for what you sell, do they find you or your competitor? For most local businesses, local SEO is the single highest-return marketing investment there is — and most are barely doing it. This guide walks through exactly how to show up when nearby customers are ready to buy.',
+      },
+      { type: 'heading', id: 'why-local-seo', text: 'Why local SEO matters more than you think' },
+      {
+        type: 'paragraph',
+        text: 'People who search "near me" or for a service in their city are ready to act — they are not browsing, they are buying. Ranking in the local map pack puts your business in front of them at the exact moment of intent. For a shop, clinic, restaurant or service business in Nepal, that visibility turns directly into calls, visits and sales.',
+      },
+      { type: 'heading', id: 'google-business-profile', text: 'Step 1: Perfect your Google Business Profile' },
+      {
+        type: 'list',
+        items: [
+          'Claim and fully complete your profile — every field, accurately.',
+          'Choose the most specific business category that fits what you do.',
+          'Add real photos of your business, products and team.',
+          'Keep your name, address and phone number identical everywhere online.',
+          'Post updates and offers regularly to signal that you are active.',
+        ],
+      },
+      { type: 'heading', id: 'reviews', text: 'Step 2: Build a steady flow of reviews' },
+      {
+        type: 'paragraph',
+        text: 'Reviews are one of the strongest local ranking signals — and the strongest trust signal for customers. Make asking for reviews a simple, consistent habit: a friendly message after a purchase, a QR code at your counter, a link in your invoices. Always reply to reviews, positive and negative, politely and promptly. It shows Google and future customers that you care.',
+      },
+      {
+        type: 'quote',
+        text: 'Local SEO is not about tricking Google. It is about clearly telling Google what you do, where you do it, and proving that customers trust you.',
+        cite: 'Suresh Bishwakarma',
+      },
+      { type: 'heading', id: 'get-started', text: 'Step 3: Consistency wins the long game' },
+      {
+        type: 'paragraph',
+        text: 'Local SEO is not a one-time task — it is a habit that compounds. Keep your profile fresh, keep earning reviews, keep your listings consistent, and add helpful local content over time. Do this steadily and you will quietly overtake competitors who set it up once and forgot it. Want a done-for-you local SEO plan for your business? Let us talk.',
+      },
+    ],
+  },
+  {
+    slug: 'why-your-website-isnt-converting',
+    title: 'Why Your Website Is Not Converting (And How to Fix It)',
+    excerpt:
+      'Traffic without conversions is just expensive vanity. Here are the most common reasons visitors leave without buying — and the practical fixes that turn them into customers.',
+    category: 'Conversion',
+    tags: ['Conversion', 'Web', 'CRO', 'Landing Pages'],
+    author: 'Suresh Bishwakarma',
+    date: '2026-07-01',
+    readingMinutes: 7,
+    cover:
+      'https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=1600&q=80',
+    content: [
+      {
+        type: 'paragraph',
+        text: 'Getting people to your website is only half the battle. If they arrive and leave without taking action, all that traffic — and the money you spent to get it — is wasted. The good news: most conversion problems come down to a handful of fixable issues. Here is what to look for and how to fix it.',
+      },
+      { type: 'heading', id: 'why-not-converting', text: 'The usual suspects' },
+      {
+        type: 'list',
+        items: [
+          'It is not clear what you do or who you help within five seconds.',
+          'There is no obvious next step — or too many competing ones.',
+          'The page is slow, especially on mobile.',
+          'It talks about you, not about the customer and their problem.',
+          'There is nothing to build trust — no proof, reviews or results.',
+        ],
+      },
+      { type: 'heading', id: 'clarity', text: 'Fix 1: Lead with clarity, not cleverness' },
+      {
+        type: 'paragraph',
+        text: 'A confused visitor never buys. Within seconds, your page should answer three questions: what do you offer, who is it for, and what should I do next. Swap clever slogans for a clear promise, and give every page one primary call to action. Clarity almost always beats creativity when it comes to conversion.',
+      },
+      { type: 'heading', id: 'friction', text: 'Fix 2: Remove friction and add trust' },
+      {
+        type: 'paragraph',
+        text: 'Every extra step, slow load and unnecessary form field costs you customers. Speed up your pages, shorten your forms, and make the path to action obvious. Then earn belief with proof — testimonials, real results, recognisable logos and clear guarantees. People buy when the reward feels certain and the effort feels small.',
+      },
+      {
+        type: 'quote',
+        text: 'You do not need more traffic as much as you need to waste less of the traffic you already have.',
+        cite: 'Suresh Bishwakarma',
+      },
+      { type: 'heading', id: 'test', text: 'Fix 3: Test, do not guess' },
+      {
+        type: 'paragraph',
+        text: 'Your opinion about your website matters far less than your visitors behaviour. Use analytics to see where people drop off, form a simple hypothesis, and test one change at a time. Small, consistent improvements to your headline, offer and call to action compound into a dramatically more profitable website. If yours is not converting the way it should, book a free consultation and I will help you find the leaks.',
+      },
+    ],
+  },
+  {
     slug: 'ai-marketing-guide-for-nepali-businesses',
     title: 'The 2026 AI Marketing Playbook for Nepali Businesses',
     excerpt:
