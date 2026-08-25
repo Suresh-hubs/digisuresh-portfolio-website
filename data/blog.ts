@@ -17,6 +17,7 @@ export const blogPosts: BlogPost[] = [
     readingMinutes: 8,
     cover:
       'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1600&q=80',
+    featured: true,
     content: [
       {
         type: 'paragraph',
@@ -169,7 +170,6 @@ export const blogPosts: BlogPost[] = [
     readingMinutes: 9,
     cover:
       'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1600&q=80',
-    featured: true,
     content: [
       {
         type: 'paragraph',
